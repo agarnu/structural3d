@@ -6,6 +6,8 @@ authors:
   - given-names: "Alberto"
     family-names: "García Núñez"
 version: 0.1.0
+repository-code: "https://github.com/agarnu/structural3d"
+date-released: 2026-12-03
 license: MIT
 keywords:
   - 3d

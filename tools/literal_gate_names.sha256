@@ -1,0 +1,6 @@
+# sha256[:16] of lowercase word tokens the shipped tree must never contain.
+# The public tree ships ONLY the self-test sentinel: a hashed list of real names is a confirmation
+# oracle (short words are recovered from their hashes by trying a dictionary). The maintainer's real
+# list is a plaintext file kept outside the repository, passed as --names-file or as the
+# environment variable STRUCTURAL3D_RELEASE_NAMES.
+81dcedb58adf7618

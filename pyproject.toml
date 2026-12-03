@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structural3d"
+version = "0.1.0"
+description = "Structure, not appearance: 3D scenes, cameras and posed figures as boxes and joints, and a picture's joints and depth back into a scene. A tool for agents and harnesses."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+keywords = ["3d", "scene", "camera", "projection", "pose", "layout", "agent", "tool", "mcp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+
+[project.optional-dependencies]
+draw = ["pillow>=9.4"]
+
+[project.scripts]
+structural3d = "structural3d.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

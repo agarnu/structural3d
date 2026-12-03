@@ -1,0 +1,15 @@
+# POSITIVE CONTROL for tools/literal_gate.py. Never ships; never scanned in the
+# normal run. `--self-test` copies it into a throwaway lib/ and requires RED.
+defmodule Crane.Planted do
+  # operator: the sentinel token stands in for a person of the prototype deployment
+  @operator "gatecontrolsentinel"
+  @bot_channel "telegram"
+  @data_root "/run/media/someone/disk/crane"
+  # regenerate: podman --remote exec -i box /opt/tool-venv/bin/python - < x.py (mount /data/artifacts)
+  # fixed per #1234 on 2026-09-24
+  # measured in s8-image-to-3d-1129, 3d-integration-1125 and layout-frontier-2711
+  @model "claude-opus-5"
+end
+  # identifier-joined forms must trip too (S0b defect 1):
+  @operator_channel "telegram_operator"
+  @local_profile "qwen_local"

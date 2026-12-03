@@ -1,0 +1,95 @@
+{
+ "schema": "crane-element/1",
+ "elements": [
+  {
+   "id": "signalman",
+   "kind": "skeleton",
+   "bbox": [
+    226.817,
+    63.553,
+    783.094,
+    1082.905
+   ],
+   "frame": {
+    "w": 832,
+    "h": 1216,
+    "space": "px",
+    "image": "synthetic://page"
+   },
+   "content": {},
+   "order": null,
+   "parent": null,
+   "evidence": {
+    "grade": "derived",
+    "source": "skeleton"
+   },
+   "caption": "A railway signalman standing facing the viewer, in a white boiler suit, a scarlet cap, a lime-green glove on one hand and a magenta glove on the other, and cobalt-blue boots.",
+   "keypoints": {
+    "nose": [
+     416.0,
+     290.0
+    ],
+    "neck": [
+     416.0,
+     360.0
+    ],
+    "r_shoulder": [
+     362.0,
+     358.0
+    ],
+    "l_shoulder": [
+     470.0,
+     358.0
+    ],
+    "r_elbow": [
+     360.0,
+     255.0
+    ],
+    "r_wrist": [
+     390.0,
+     155.0
+    ],
+    "l_elbow": [
+     580.0,
+     360.0
+    ],
+    "l_wrist": [
+     690.0,
+     362.0
+    ],
+    "r_hip": [
+     385.0,
+     560.0
+    ],
+    "l_hip": [
+     447.0,
+     560.0
+    ],
+    "r_knee": [
+     330.0,
+     780.0
+    ],
+    "l_knee": [
+     502.0,
+     780.0
+    ],
+    "r_ankle": [
+     290.0,
+     1000.0
+    ],
+    "l_ankle": [
+     542.0,
+     1000.0
+    ]
+   },
+   "parts": {
+    "head": "His head, in a scarlet cap.",
+    "r_hand": "His raised hand, in a lime-green glove.",
+    "l_hand": "His outstretched hand, in a magenta glove.",
+    "l_foot": "His foot, in a cobalt-blue boot.",
+    "r_foot": "His foot, in a cobalt-blue boot."
+   },
+   "pose_text": false
+  }
+ ]
+}

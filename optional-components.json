@@ -1,0 +1,22 @@
+{
+ "about": "Outside components this library can be used with. None is bundled, fetched or loaded by this package: each is run by the caller, and this library reads its output. An installer that bundles one of them must show its licence and ask before fetching it; when the caller does not have one, the library does what `fallback` says and reports it in `assumed` and `cautions`. Licences were re-read at each project's own source on 2026-12-01; read them again for the version you install.",
+ "components": [
+  {"id": "pose-detector", "purpose": "the 2D joints of each person in a picture", "consumed_by": ["picture_to_scene", "adherence"],
+   "form": "OpenPose's 18-keypoint body names (its COCO model; called BODY-18 here), or OpenPose-format JSON", "required_for": "any picture -> scene work",
+   "examples": [{"name": "OpenPose", "licence": "its own licence: noncommercial research use by academic or non-profit organisations only", "accept_required": true},
+                {"name": "DWPose", "licence": "Apache-2.0", "accept_required": false}],
+   "fallback": "none: without joints there is no figure to fit"},
+  {"id": "metric-point-map", "purpose": "a camera, a ground and a measured depth for every joint", "consumed_by": ["picture_to_scene", "picture_surfaces", "figure_mesh"],
+   "form": "(H, W, 3) metres in the camera's frame", "required_for": "picture_surfaces; a measured camera",
+   "examples": [{"name": "MoGe-2", "licence": "MIT (code, except the bundled DINOv2 code: Apache-2.0; weights marked MIT)", "accept_required": false}],
+   "fallback": "the camera is assumed (a field of view of 50 degrees across the longer side), the ground is taken from the feet, and every limb's depth is a choice between two readings listed as `ambiguous`"},
+  {"id": "relative-depth", "purpose": "which of two readings of a limb is nearer, when there is no point map", "consumed_by": ["picture_to_scene"],
+   "form": "(H, W), larger is nearer", "required_for": "nothing",
+   "examples": [{"name": "Depth Anything V2 Small", "licence": "Apache-2.0 (the Small model only; Base, Large and Giant are CC-BY-NC-4.0)", "accept_required": false}],
+   "fallback": "as for the point map"},
+  {"id": "line-detector", "purpose": "a camera from the straight lines of a picture", "consumed_by": ["camera_from_lines", "picture_to_scene"],
+   "form": "[[x0, y0, x1, y1], ...] in pixels", "required_for": "camera_from_lines",
+   "examples": [{"name": "OpenCV LSD", "licence": "Apache-2.0 (OpenCV 4.5.0 and later; the detector itself was removed for a licence reason and is in the main module again from 4.5.4)", "accept_required": false}],
+   "fallback": "the camera comes from the point map, or is assumed"}
+ ]
+}

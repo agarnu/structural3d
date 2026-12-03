@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use structural3d in work you publish, please cite it as below. The methods it builds on are listed in docs/references.md; please cite those too where you rely on them."
+title: "structural3d: 3D scenes, cameras and posed figures as boxes and joints, for agents"
+type: software
+authors:
+  - given-names: "Alberto"
+    family-names: "García Núñez"
+version: 0.1.0
+license: MIT
+keywords:
+  - 3d
+  - camera
+  - projection
+  - pose
+  - layout
+  - agents
+  - mcp

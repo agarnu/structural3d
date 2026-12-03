@@ -1,0 +1,126 @@
+{
+ "schema": "crane-element/1",
+ "elements": [
+  {
+   "id": "signalman",
+   "kind": "skeleton",
+   "bbox": [
+    96.01,
+    126.31,
+    735.991,
+    1175.99
+   ],
+   "frame": {
+    "image": "synthetic://page",
+    "w": 832,
+    "h": 1216,
+    "space": "px"
+   },
+   "content": {},
+   "order": null,
+   "parent": null,
+   "evidence": {
+    "grade": "derived",
+    "source": "scene_project crane-scene/1 view signalman@y180p4"
+   },
+   "entity": "signalman",
+   "pose": {
+    "scene": "signalman-turn",
+    "node": "signalman",
+    "view": "signalman@y180p4",
+    "camera": "signalman@y180p4"
+   },
+   "depth": 2.970282,
+   "depth_far": 3.211763,
+   "shape": "skeleton",
+   "caption": "A railway signalman in a white boiler suit, a scarlet peaked cap, one lime-green glove, one magenta glove and cobalt-blue boots. Seen from behind, the back of the head toward the viewer.",
+   "keypoints": {
+    "nose": [
+     534.075,
+     424.626
+    ],
+    "neck": [
+     537.251,
+     492.736
+    ],
+    "r_shoulder": [
+     617.074,
+     492.736
+    ],
+    "r_elbow": [
+     630.427,
+     342.605
+    ],
+    "r_wrist": [
+     631.636,
+     222.724
+    ],
+    "l_shoulder": [
+     457.428,
+     492.736
+    ],
+    "l_elbow": [
+     308.994,
+     488.254
+    ],
+    "l_wrist": [
+     192.426,
+     488.254
+    ],
+    "r_hip": [
+     591.247,
+     721.387
+    ],
+    "r_knee": [
+     630.834,
+     907.264
+    ],
+    "r_ankle": [
+     669.811,
+     1090.279
+    ],
+    "l_hip": [
+     480.823,
+     721.387
+    ],
+    "l_knee": [
+     439.259,
+     907.264
+    ],
+    "l_ankle": [
+     398.336,
+     1090.279
+    ],
+    "r_ear": [
+     572.63,
+     401.816
+    ],
+    "l_ear": [
+     503.452,
+     401.816
+    ]
+   },
+   "parts": {
+    "head": "The back of his head, in a scarlet peaked cap.",
+    "r_hand": "His hand in a lime-green glove.",
+    "l_hand": "His hand in a magenta glove.",
+    "l_foot": "His foot in a cobalt-blue boot.",
+    "r_foot": "His foot in a cobalt-blue boot."
+   },
+   "head_size": 101.491,
+   "figure": {
+    "facing": "away from the viewer",
+    "left_is": "picture left",
+    "head_shows": "back",
+    "head_turn_deg": 175.7,
+    "hidden": [
+     "nose",
+     "r_eye",
+     "l_eye"
+    ]
+   },
+   "z": 0,
+   "pose_text": false
+  }
+ ]
+}

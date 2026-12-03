@@ -1,0 +1,125 @@
+{
+ "schema": "crane-element/1",
+ "elements": [
+  {
+   "id": "signalman",
+   "kind": "skeleton",
+   "bbox": [
+    96.0,
+    188.322,
+    736.0,
+    1176.0
+   ],
+   "frame": {
+    "image": "synthetic://page",
+    "w": 832,
+    "h": 1216,
+    "space": "px"
+   },
+   "content": {},
+   "order": null,
+   "parent": null,
+   "evidence": {
+    "grade": "derived",
+    "source": "scene_project crane-scene/1 view signalman@y180p4"
+   },
+   "entity": "signalman",
+   "pose": {
+    "scene": "signalman-turn",
+    "node": "signalman",
+    "view": "signalman@y180p4",
+    "camera": "signalman@y180p4"
+   },
+   "depth": 4.300238,
+   "depth_far": 4.49278,
+   "shape": "skeleton",
+   "caption": "A railway signalman in a white boiler suit, a scarlet peaked cap, one lime-green glove, one magenta glove and cobalt-blue boots.",
+   "keypoints": {
+    "nose": [
+     530.326,
+     464.608
+    ],
+    "neck": [
+     532.469,
+     530.714
+    ],
+    "r_shoulder": [
+     629.442,
+     530.714
+    ],
+    "r_elbow": [
+     641.659,
+     390.61
+    ],
+    "r_wrist": [
+     642.542,
+     279.226
+    ],
+    "l_shoulder": [
+     435.495,
+     530.714
+    ],
+    "l_elbow": [
+     296.253,
+     526.521
+    ],
+    "l_wrist": [
+     186.906,
+     526.521
+    ],
+    "r_hip": [
+     598.496,
+     745.413
+    ],
+    "r_knee": [
+     636.209,
+     921.133
+    ],
+    "r_ankle": [
+     673.566,
+     1095.196
+    ],
+    "l_hip": [
+     464.81,
+     745.413
+    ],
+    "l_knee": [
+     425.762,
+     921.133
+    ],
+    "l_ankle": [
+     387.083,
+     1095.196
+    ],
+    "r_ear": [
+     565.365,
+     446.015
+    ],
+    "l_ear": [
+     500.625,
+     446.015
+    ]
+   },
+   "parts": {
+    "head": "His head, in a scarlet peaked cap.",
+    "r_hand": "His hand in a lime-green glove.",
+    "l_hand": "His hand in a magenta glove.",
+    "l_foot": "His foot in a cobalt-blue boot.",
+    "r_foot": "His foot in a cobalt-blue boot."
+   },
+   "head_size": 95.69,
+   "figure": {
+    "facing": "away from the viewer",
+    "left_is": "picture left",
+    "head_shows": "back",
+    "head_turn_deg": 176.9,
+    "hidden": [
+     "nose",
+     "r_eye",
+     "l_eye"
+    ]
+   },
+   "z": 0
+  }
+ ]
+}
